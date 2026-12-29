@@ -15,7 +15,7 @@ week-04/
 ├── documents/
 ├── outputs/
 ├── screenshots/
-└── chroma_db/          # created locally when the knowledge base is built
+└── chroma_db/         
 ```
 
 ## Setup
@@ -25,7 +25,7 @@ week-04/
 3. Put the approved fictional `.txt` and `.pdf` files in `documents/`.
 4. Add a Groq API key to `.streamlit/secrets.toml`:
    ```toml
-   GROQ_API_KEY = "your_api_key_here"
+   GROQ_API_KEY = "api_key"
    ```
    Do not commit this file or expose the key in screenshots.
 5. Run:
