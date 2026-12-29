@@ -1,0 +1,13 @@
+FICTIONAL UNIVERSITY LIBRARY
+
+The university library operates from Monday
+to Friday, 8:00 AM to 8:00 PM.
+
+On Saturdays, the library operates from
+9:00 AM to 4:00 PM.
+
+The library remains closed on Sundays
+and officially declared holidays.
+
+Students must carry their valid college ID
+card to enter the library.

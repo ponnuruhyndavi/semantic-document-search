@@ -1,0 +1,28 @@
+Status: Illustrative format/example only. Replace this record with the actual output returned by your ChromaDB query before submission.
+
+Query:
+How many academic leave days can a student request?
+
+Retrieved result 1:
+Text: Students may request up to five academic leave days during each semester. Leave requests must be submitted through the Student Portal at least two working days before the requested leave begins.
+Metadata:
+  source_id: SRC005
+  filename: fictional_handbook.pdf
+  page: 1
+  chunk_id: FHB-2026-001-p1-c1
+  distance: [insert actual ChromaDB distance]
+
+Retrieved result 2:
+Text: Approval from the student's Department Coordinator is required before the leave is treated as approved.
+Metadata:
+  source_id: SRC005
+  filename: fictional_handbook.pdf
+  page: 1
+  chunk_id: FHB-2026-001-p1-c2
+  distance: [insert actual ChromaDB distance]
+
+Inspection notes:
+- The first passage directly answers the number of permitted leave days.
+- The second passage provides the approval condition.
+- The source and page metadata identify the origin of each passage.
+- Do not report a similarity percentage unless you explicitly calculate and validate a conversion from the configured distance metric.

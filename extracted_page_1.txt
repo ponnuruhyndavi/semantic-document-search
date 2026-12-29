@@ -1,0 +1,15 @@
+Fictional University Student Handbook
+Page 1 — Academic Leave Policy
+Document ID: FHB-2026-001 | Publication date: 29 December 2026
+
+This handbook is a fictional training document created for the Week 04 PDF and Knowledge-base Q&A Bot practical assignment. It does not describe the policies of a real university.
+
+Students may request up to five academic leave days during each semester. Leave requests must be submitted through the Student Portal at least two working days before the requested leave begins.
+
+Approval from the student's Department Coordinator is required before the leave is treated as approved. Submitting a request does not automatically mean that leave has been granted.
+
+A medical leave request must include supporting documentation. The Department Coordinator may ask the student to provide clarification when the submitted information is incomplete.
+
+Students are responsible for checking the status of their requests in the Student Portal. For questions about a pending request, students should contact their Department Coordinator.
+As this conversation gets longer, ChatGPT may lose track of details from earlier in the chat. Upgrade for more context in every conversation.
+

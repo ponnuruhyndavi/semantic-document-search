@@ -1,0 +1,6 @@
+filename,source_id,publication_date,allowed_audience,extraction_status
+library_hours.txt,SRC001,2026-12-01,All,Success
+borrowing_policy.txt,SRC002,2026-12-01,Students,Success
+examination_faq.txt,SRC003,2026-12-01,Students,Success
+student_handbook.txt,SRC004,2026-12-01,Students,Success
+fictional_handbook.pdf,SRC005,2026-12-01,Students,Pending

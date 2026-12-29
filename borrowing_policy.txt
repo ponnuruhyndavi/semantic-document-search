@@ -1,0 +1,13 @@
+LIBRARY BORROWING POLICY
+
+Students can borrow a maximum of three books.
+
+The borrowing period is 14 days.
+
+A late return fine of Rs. 5 per day
+is applicable for each overdue book.
+
+Reference books cannot be borrowed.
+
+Students must return damaged books
+to the library administrator.

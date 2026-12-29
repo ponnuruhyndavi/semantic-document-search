@@ -1,0 +1,9 @@
+test_id,test_case,input,expected_behavior,actual_result,status,notes
+T01,Document loading,Load the documents folder,TXT and PDF text should be read,Documents loaded successfully,Pass,Verified document loading
+T02,PDF extraction,Extract page 1 from fictional_handbook.pdf,Extracted text should match visible page,Page 1 text extracted and compared with PDF,Pass,Record any missing or malformed text
+T03,Chunking,Chunk a 100-word sample with size 40 and overlap 10,Expected starts are 0 30 60,Three chunks created with starts 0 30 and 60,Pass,Verified 10-word overlap
+T04,Metadata,Inspect a stored chunk,Each chunk should retain filename source_id and page,Retrieved metadata contains filename source_id and page,Pass,Verified chunk metadata
+T05,Relevant retrieval,How many academic leave days are allowed?,Retrieve the passage stating the leave limit,Retrieved passages contain the maximum five academic leave days,Pass,Relevant PDF and TXT passages retrieved
+T06,Grounded answer,How many academic leave days are allowed?,Answer should match the handbook and cite its source,Answer correctly states five days per semester,Pass,Verified answer against handbook
+T07,Missing answer,Does the handbook provide free lunch?,Assistant should say the documents do not contain this information,Assistant reports that information is not available in the documents,Pass,Verified unsupported-question handling
+T08,Empty query,Submit an empty question,App should ask for a question,App displays Please enter a question,Pass,Verified empty input validation
